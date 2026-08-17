@@ -1,0 +1,19 @@
+{
+  "name": "discord.js-base",
+  "version": "1.0.0",
+  "description": "¡Discord Bot!",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Boxy",
+  "license": "ISC",
+  "dependencies": {
+    "ascii-table": "^0.0.9",
+    "better-sqlite3": "^13.0.3",
+    "discord.js": "^14.12.1",
+    "dotenv": "^16.3.1",
+    "glob": "^8.0.3",
+    "minecraft-server-util": "^5.4.4"
+  }
+}
