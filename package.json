@@ -13,6 +13,7 @@
     "better-sqlite3": "^13.0.3",
     "discord.js": "^14.12.1",
     "dotenv": "^16.3.1",
+    "express": "^5.2.1",
     "glob": "^8.0.3",
     "minecraft-server-util": "^5.4.4"
   }
